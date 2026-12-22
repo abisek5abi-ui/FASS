@@ -1,0 +1,12 @@
+body{animation:sky 18s ease infinite}@keyframes sky{50%{background-position:100% 100%}}
+main{animation:in .6s}@keyframes in{from{opacity:0}}
+.float{position:fixed;bottom:-40px;pointer-events:none;animation:rise linear infinite;opacity:.65}@keyframes rise{to{transform:translate(40px,-112vh) rotate(25deg)}}
+.flame{animation:flick .25s alternate infinite}@keyframes flick{to{transform:scale(.88,1.1) rotate(4deg)}}
+.pop,#secret{animation:show .6s}@keyframes show{from{opacity:0;transform:scale(.6)}}
+@media(prefers-reduced-motion:reduce){*,*::after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}}
+#gift{animation:hover3d 5s ease-in-out infinite}.open #gift{animation:none}@keyframes hover3d{0%,100%{transform:rotateY(-11deg)}50%{transform:translateY(-12px) rotateY(11deg)}}
+.bow{transform-box:fill-box;transform-origin:center;animation:sway 3s ease-in-out infinite}@keyframes sway{50%{transform:rotate(3deg) scale(1.03)}}
+.open .stick{animation:rise3 1.5s 1.3s forwards}@keyframes rise3{0%{transform:translateY(-12px)}60%{transform:translateY(-185px)}78%{transform:translateY(-145px)}90%{transform:translateY(-165px)}100%{transform:translateY(-155px)}}
+.open::after{content:"";position:absolute;inset:15% 10% 30%;pointer-events:none;background:radial-gradient(#fff9c9aa,transparent 65%);animation:in 1.5s}
+.spark{animation:twinkle 2s infinite}@keyframes twinkle{50%{opacity:.15;transform:scale(.5) translateY(-9px)}}
+.bit{position:absolute;left:50%;top:45%;width:8px;height:11px;animation:burst 1.5s forwards}@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(400deg);opacity:0}}
